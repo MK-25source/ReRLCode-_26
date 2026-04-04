@@ -1,5 +1,7 @@
  🚀 Asynchronous Advantage Actor-Critic (A3C) for CartPole-v1
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1C_idQzeI_wy3-wBLWNXME4N4SQtYnaPT?usp=sharing)
+
 **Author:** Rajpurohit Kritiraj Hukumsingh  
 **Registration Number:** [23BAI10859]  
 **Topic:** Continuous Balancing using Deep Reinforcement Learning  
