@@ -1,7 +1,7 @@
 """
 ============================================================
   AI Portfolio Investment Simulator using Reinforcement Learning
-  Single-file implementation — DQN Agent for Stock Trading
+  DQN Agent for Stock Trading
   Actions: Buy | Sell | Hold
   Reward:  Risk-adjusted (Sharpe-inspired)
   Benchmark: Buy-and-Hold comparison
