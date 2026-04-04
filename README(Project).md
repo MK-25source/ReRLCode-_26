@@ -1,7 +1,7 @@
 # 🌡️ Reinforcement Learning: Continuous Control for Smart Thermostats
 **A Comparative Analysis of Value-Based, Policy-Based, and Hybrid Architectures**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/182I5OMwI-GR52A2iISRQ3omLMUPnDYbc?usp=sharing))
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/182I5OMwI-GR52A2iISRQ3omLMUPnDYbc?usp=sharing)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Stable Baselines3](https://img.shields.io/badge/Stable%20Baselines3-2.0+-green.svg)](https://stable-baselines3.readthedocs.io/)
 [![Gymnasium](https://img.shields.io/badge/Gymnasium-0.28+-orange.svg)](https://gymnasium.farama.org/)
