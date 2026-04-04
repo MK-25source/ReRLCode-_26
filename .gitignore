@@ -1,0 +1,7 @@
+.vscode/settings.json
+*.pyc
+changes.txt
+debug/
+.venv/
+model/*_data.txt
+instructions.md
