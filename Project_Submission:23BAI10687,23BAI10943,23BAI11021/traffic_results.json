@@ -1,0 +1,32 @@
+{
+  "profile": "normal",
+  "episodes": 600,
+  "comparison": {
+    "DQN (ours)": {
+      "avg_queue": 5.272950010299683,
+      "std_queue": 0.24123987846619005,
+      "avg_throughput": 922.88,
+      "avg_reward": 250.516
+    },
+    "Fixed-time (10s)": {
+      "avg_queue": 10.1128999710083,
+      "std_queue": 0.48512147861201066,
+      "avg_throughput": 921.02,
+      "avg_reward": 55.99400000000001
+    },
+    "Fixed-time (5s)": {
+      "avg_queue": 6.307599973678589,
+      "std_queue": 0.2368602114200888,
+      "avg_throughput": 917.62,
+      "avg_reward": 206.50599999999997
+    },
+    "Max-pressure": {
+      "avg_queue": 5.564800024032593,
+      "std_queue": 0.2525053502621771,
+      "avg_throughput": 922.06,
+      "avg_reward": 238.43799999999996
+    }
+  },
+  "final_avg_queue": 5.4190499973297115,
+  "final_avg_throughput": 924.24
+}
