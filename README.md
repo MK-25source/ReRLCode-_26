@@ -1,8 +1,9 @@
 # 🤖 Deep Q-Network (DQN) on CartPole-v1
 
-Team Members- Dhanush Bobbisetti 23BAI11212
-              Sai Siddardha 23BAI11068
-              Harsh Prasad 23BAI11071
+Team Members:- 
+Dhanush Bobbisetti 23BAI11212
+Sai Siddardha 23BAI11068
+Harsh Prasad 23BAI11071
 
 > **Course:** Reinforcement Learning Lab — VIT Bhopal  
 > **Algorithm:** DQN with Experience Replay + Target Network  
