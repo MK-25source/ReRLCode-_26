@@ -1,5 +1,8 @@
+## Team Members:
+- Tanishk Jain (23BAI10415)
+- Soham Saoji (23BAI10494)
+
 # Latent World Models For Intrinsically Motivated Exploration
-Official repository | [arXiv:2010.02302](https://arxiv.org/abs/2010.02302) | NeurIPS 2020 Spotlight
 
 [10m video presentation from NeurIPS](https://slideslive.com/38937965/latent-world-models-for-intrinsically-motivated-exploration)
 
@@ -47,7 +50,7 @@ python -m eval --size 3 --add_ri
 python -m eval --size 3 --random
 ```
 
-Code of the environment is in [pol/pol_env.py](https://github.com/htdt/lwm/blob/master/pol/pol_env.py), it extends `gym.Env` and can be used as usual:
+
 ```python
 from pol_env import PolEnv
 env = PolEnv(size=3)
@@ -55,25 +58,5 @@ obs = env.reset()
 action = env.observation_space.sample()
 obs, reward, done, infos = env.step(action)
 env.render()
-#######
-# #   #
-# ### #
-# #@  #
-# # # #
-#   # #
-#######
-```
 
-## Bibtex
-```
-@inproceedings{LWM,
- author = {Ermolov, Aleksandr and Sebe, Nicu},
- booktitle = {Advances in Neural Information Processing Systems},
- editor = {H. Larochelle and M. Ranzato and R. Hadsell and M. F. Balcan and H. Lin},
- pages = {5565--5575},
- publisher = {Curran Associates, Inc.},
- title = {Latent World Models For Intrinsically Motivated Exploration},
- volume = {33},
- year = {2020}
-}
 ```
