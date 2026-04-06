@@ -1,4 +1,4 @@
-
+Author - Hitesh Sai B  23BAI11135
 # 🐍 Snake AI — Double Dueling DQN with Lidar-Style Vision
 
 This project implements an AI agent that learns to play Snake using Double Dueling Deep Q-Learning, built with PyTorch and Pygame.
