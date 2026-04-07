@@ -1,5 +1,12 @@
 # Deep Q-Learning Agent for Traffic Signal Control
 
+## Group Members :
+ ### 23BAI10237 - Avinash Kushwaha
+ ### 23BAI10414 - Aarya Butolia
+ ### 23BAI10777 - Manvi Sharma
+
+### Slot: A24+E21+F22 , CLASS ID : 510
+
 A PyTorch-based Deep Q-Learning agent that learns to operate a single 4-way intersection in **SUMO**. The repo bundles a configurable training pipeline, a small CLI, and plotting utilities so you can focus on experimenting.
 
 - **Agent**: epsilon-greedy DQN with experience replay and a configurable fully connected network.
