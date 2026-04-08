@@ -1,0 +1,11 @@
+time_of_day,app_type,screen_minutes,focus_level,addiction_level,productivity,risk_score,recommended_action,goal,mood
+Late Night,Social Media / Reels,90,0.55,0.65,0.5,0.589,Priority Focus Reminder,Sleep,Slightly distracted 
+Afternoon,Deep Work / Study,90,0.55,0.8,0.5,0.449,Priority Focus Reminder,Finish assignment draft,Slightly distracted but motivated
+Late Night,Social Media / Reels,120,0.45,0.75,0.5,0.589,Suggest Productive Task,Finish assignment draft,Slightly distracted but motivated,pending
+Morning,Deep Work / Study,90,0.55,0.45,0.6,0.4,Suggest Break,Finish assignment draft,Slightly distracted but motivated,pending
+Morning,Deep Work / Study,90,0.55,0.45,0.6,0.4,Suggest Productive Task,Finish assignment draft,Slightly distracted but motivated,pending
+Late Night,Social Media / Reels,120,0.45,0.65,0.45,0.611,Suggest Break,Sleep,Very distracted,pending
+Late Night,Social Media / Reels,120,0.45,0.65,0.45,0.611,Suggest Break,Sleep,Very distracted,pending
+Morning,Deep Work / Study,90,0.55,0.45,0.6,0.437,Suggest Break,Finish assignment draft,Slightly distracted but motivated,pending
+Morning,Deep Work / Study,90,0.55,0.45,0.6,0.443,Suggest Productive Task,Finish assignment draft,Slightly distracted but motivated,pending
+Evening,Social Media / Reels,127,0.45,0.7,0.35,0.56,Suggest Productive Task,Finish assignment draft,Slightly distracted but motivated,pending
