@@ -62,7 +62,7 @@ The agent starts with random actions (exploration). Over time, it learns from ex
 
 ---
 
-## Presentation Tips
+## Presentation
 - Clean, beginner-friendly UI
 - Smooth gameplay and clear controls
 - Console shows training progress
